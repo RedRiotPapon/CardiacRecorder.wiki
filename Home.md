@@ -7,7 +7,7 @@ Welcome to the Cardiac_Recorder wiki! Learn about the app and monitor your _Bloo
 
 ## Documentation
 1. [Objective](https://github.com/RedRiotPapon/CardiacRecorder/wiki/Objective)
-2. [Features]()
+2. [Features](https://github.com/RedRiotPapon/CardiacRecorder/wiki/Features)
 3. [UML Diagram]()
 4. [User Interface Mockup]() 
 5. [Story Board Sequence]()
