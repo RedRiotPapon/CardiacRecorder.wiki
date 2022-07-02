@@ -6,7 +6,7 @@ Welcome to the Cardiac_Recorder wiki! Learn about the app and monitor your _Bloo
 * [Md Hefzul Hossain Papon '1807089](https://github.com/RedRiotPapon)
 
 ## Documentation
-1. [Objective](https://github.com/MrArgho/hlw/wiki/Objective)
+1. [Objective](https://github.com/RedRiotPapon/CardiacRecorder/wiki/Objective)
 2. [Features]()
 3. [UML Diagram]()
 4. [User Interface Mockup]() 
