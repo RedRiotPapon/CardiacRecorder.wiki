@@ -1,5 +1,6 @@
 Our "Cardiac-Recorder" app will provide the user to monitor his blood pressure and heart rate.
-##Each measurement have the following field:
+
+### Each measurement have the following field:
 * date(presented in dd-mm-yyyy format)
 * time(presented in hh:mm format)
 * systolic pressure in mm Hg (non-negative integer)
@@ -7,7 +8,7 @@ Our "Cardiac-Recorder" app will provide the user to monitor his blood pressure a
 * heart rate in beats per minute (non-negative integer)
 * comment (textual, up to 20 characters)
 
-##The app should allow the user to:
+### The app should allow the user to:
 
 * show a list of measurements
 * add a new measurement (which always appends to the bottom end of the list)
